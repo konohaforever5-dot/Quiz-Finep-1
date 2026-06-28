@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Desafio Finep: Você Conhece a Inovação Brasileira?</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TELA INICIAL -->
+    <div id="telaInicial">
+
+        <img src="imagens/logo.png" alt="Logo Finep" class="logo">
+
+        <h1>Bem-vindo ao Quiz de Inovação da Finep!</h1>
+
+        <h3>
+            Participe respondendo às perguntas e concorra a brindes exclusivos!
+        </h3>
+
+        <button id="btnIniciar" onclick="iniciarQuiz()">
+            INICIAR
+        </button>
+
+    </div>
+
+    <!-- TELA INSTAGRAM -->
+    <div id="telaInstagram" style="display:none;">
+
+        <img src="imagens/logo.png" alt="Logo Finep" class="logo">
+
+        <h2>
+            Antes de começar, siga a Finep<br>
+            no Instagram e esteja sempre<br>
+            por dentro das nossas novidades!
+        </h2>
+
+        <img src="imagens/qrcode.png" alt="QR Code" class="qrCode">
+
+        <h2>Boa sorte!</h2>
+
+        <button id="btnJogar" onclick="comecarQuiz()">
+            JOGAR
+        </button>
+
+    </div>
+
+   <!-- QUIZ -->
+<div id="quiz" style="display:none;">
+
+    <img src="imagens/logo.png" alt="Logo Finep" class="logo">
+
+    <h1>Desafio Finep: Você Conhece a Inovação Brasileira?</h1>
+
+    <h3 id="textoRegras"></h3>
+
+    <h2 id="cronometro"></h2>
+
+    <h2 id="pergunta"></h2>
+
+    <img id="imagemPergunta" width="300">
+
+    <div id="alternativas"></div>
+
+    <h2 id="resultado"></h2>
+
+</div>
+<!-- TELA DE CADASTRO -->
+<div id="telaCadastro" style="display:none;">
+
+    <img src="imagens/logo.png" alt="Logo Finep" class="logo">
+
+    <h1>🎯 Falta só um passo!</h1>
+
+    <h3>
+        Obrigado por participar do Desafio Finep.<br><br>
+
+        Para concluir sua participação e descobrir seu resultado,
+        preencha rapidamente o cadastro abaixo.
+    </h3>
+
+    <input type="text" id="nome" placeholder="Nome">
+
+    <div class="campoPrivado">
+        <input type="password" id="email" placeholder="E-mail">
+
+        <button type="button"
+
+                class="btnOlho"
+                onclick="alternarVisibilidade('email', this)">
+           👁
+        </button>
+ 
+    </div>
+
+    <div class="campoPrivado">
+        <input type="password" id="telefone" placeholder="Telefone">
+
+        <button type="button"
+                class="btnOlho"
+                onclick="alternarVisibilidade('telefone', this)">
+           👁
+        </button>
+    </div>
+
+    <input type="text" id="empresa" placeholder="Empresa">
+
+   <p id="mensagemErro"></p>
+
+   <button id="btnResultado" onclick="mostrarResultado()">
+       VER MEU RESULTADO
+   </button>
+
+</div>
+<audio id="somVitoria" src="sons/aplausos.mp3"></audio>
+<audio id="somDerrota" src="sons/fiasco.mp3"></audio>
+<audio id="somTempo" src="sons/bip.mp3"></audio>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

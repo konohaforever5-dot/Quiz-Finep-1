@@ -1,0 +1,480 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    min-height: 100vh;
+
+    /* Fundo para computador, notebook e TV */
+    background-image: url("imagens/fundo-pc.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* TELA INICIAL */
+
+#telaInicial{
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.logo{
+    width: 300px;
+    margin-bottom: 40px;
+}
+
+#telaInicial h1{
+    color: white;
+    font-size: clamp(28px, 4vw, 60px);
+    max-width: 800px;
+}
+
+#telaInicial h3{
+    color: white;
+    font-size: clamp(18px, 2vw, 32px);
+    max-width: 700px;
+    font-weight: normal;
+}
+
+#btnIniciar{
+    background: #f16500;
+    color: white;
+
+    border: none;
+    border-radius: 50px;
+
+    padding: 20px 60px;
+
+    font-size: clamp(24px, 2vw, 36px);
+    font-weight: bold;
+
+    margin: 40px auto 0 auto;
+
+    display: block;
+
+    cursor: pointer;
+}
+
+/* QUIZ */
+
+#quiz{
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+}
+
+#alternativas{
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+#alternativas button{
+    width: 80%;
+
+    max-width: 700px;
+
+    display: block;
+
+    margin: 0;
+
+    padding: 20px;
+
+    border-radius: 50px;
+
+    font-size: clamp(18px, 2vw, 28px);
+}
+
+#resultado{
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    margin-top: 20px;
+    min-height: 50px;
+
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+}
+
+#imagemPergunta{
+    display: block;
+    margin: 20px auto;
+}
+
+#pergunta{
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+    font-size: clamp(24px, 3vw, 42px);
+}
+
+h1{
+    color: black;
+}
+
+#quiz h1{
+    color: white;
+}
+
+#quiz h3{
+    color: white;
+}
+
+.telaFinal{
+    min-height: 100vh;
+    color: white;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.logoFinal{
+    width: 250px;
+    margin-bottom: 40px;
+}
+
+.telaFinal h1{
+    color: white !important;
+    font-size: clamp(32px, 4vw, 56px);
+}
+
+.telaFinal h2{
+    color: white !important;
+    font-size: clamp(22px, 3vw, 36px);
+    font-weight: normal;
+}
+
+.iconePresente{
+    font-size: 100px;
+    margin: 40px 0;
+}
+
+.btnVoltar{
+    background: #f16500;
+    color: white;
+    border: none;
+    border-radius: 50px;
+
+    width: 300px;
+    height: 90px;
+
+    font-size: 36px;
+    font-weight: bold;
+
+    margin-top: 40px;
+    cursor: pointer;
+}
+
+#telaInstagram{
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+}
+
+.qrCode{
+    width: 180px;
+    margin: 20px 0;
+}
+
+#btnJogar{
+    background: #f16500;
+    color: white;
+
+    border: none;
+    border-radius: 50px;
+
+    width: 220px;
+    height: 80px;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    display: block;
+    margin: 30px auto 0 auto;
+}
+
+.logoFixa{
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 140px;
+    z-index: 1000;
+}
+
+.iconeTriste{
+    font-size: 120px;
+    margin: 30px 0;
+    color: white;
+}
+
+/* ==========================
+   CELULARES E TABLETS
+   ========================== */
+
+@media (max-width: 768px){
+
+    body{
+        background-image: url("imagens/fundo-celular.png");
+    }
+
+    .logo{
+        width: 200px;
+    }
+
+    #telaInicial h1{
+        font-size: 28px;
+    }
+
+    #telaInicial h3{
+        font-size: 18px;
+    }
+
+    #btnIniciar{
+        width: 220px;
+        height: 70px;
+        font-size: 24px;
+        padding: 0;
+    }
+
+    #btnJogar{
+        width: 220px;
+        height: 70px;
+        font-size: 24px;
+    }
+
+    #pergunta{
+        font-size: 24px;
+        margin: 20px;
+    }
+
+    #alternativas button{
+        width: 95%;
+        font-size: 18px;
+        padding: 15px;
+    }
+
+    .telaFinal h1{
+        font-size: 32px;
+    }
+
+    .telaFinal h2{
+        font-size: 22px;
+    }
+
+    .btnVoltar{
+        width: 220px;
+        height: 70px;
+        font-size: 24px;
+    }
+
+    .logoFixa{
+        width: 100px;
+        top: 10px;
+        left: 10px;
+    }
+
+    .qrCode{
+        width: 140px;
+    }
+    .campoPrivado{
+       width: 95%;
+    }
+
+    #nome,
+    #empresa{
+      width: 95%;
+    }
+
+   .campoPrivado button{
+      font-size: 24px;
+    }
+}
+
+/* TVs e telas muito grandes */
+
+@media (min-width: 1600px){
+
+    .logo{
+        width: 380px;
+    }
+
+    #btnIniciar{
+        padding: 30px 80px;
+    }
+
+    .btnVoltar{
+        width: 350px;
+        height: 100px;
+        font-size: 42px;
+    }
+}
+#cronometro{
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 20px 0;
+
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+}
+
+
+/* ==========================
+   TELA DE CADASTRO
+   ========================== */
+
+#telaCadastro{
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+
+    padding: 20px;
+}
+
+#telaCadastro h1{
+    color: white;
+    font-size: clamp(32px, 4vw, 56px);
+}
+
+#telaCadastro h3{
+    color: white;
+    font-size: clamp(18px, 2vw, 28px);
+
+    max-width: 700px;
+
+    font-weight: normal;
+
+    margin-bottom: 30px;
+}
+
+#telaCadastro input{
+    padding: 18px;
+    border: 3px solid transparent;
+    border-radius: 30px;
+    font-size: 20px;
+    transition: 0.3s;
+
+    box-sizing: border-box;
+}
+
+#btnResultado{
+
+    background: #f16500;
+    color: white;
+
+    border: none;
+    border-radius: 50px;
+
+    width: 300px;
+    height: 80px;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    margin-top: 30px;
+
+    cursor: pointer;
+}
+.campoErro{
+    border: 3px solid red !important;
+}
+
+#mensagemErro{
+    color: #ff4d4d;
+    font-size: 22px;
+    font-weight: bold;
+
+    min-height: 30px;
+
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.campoPrivado{
+    position: relative;
+
+    width: 80%;
+    max-width: 500px;
+
+    margin: 10px 0;
+}
+
+.campoPrivado input{
+    width: 100%;
+
+    padding: 18px;
+    padding-right: 60px;
+
+    border: 3px solid transparent;
+
+    border-radius: 30px;
+
+    font-size: 20px;
+
+    box-sizing: border-box;
+}
+
+.campoPrivado .btnOlho{
+    position: absolute;
+
+    top: 50%;
+    right: 20px;
+
+    transform: translateY(-50%);
+
+    background: none;
+    border: none;
+
+    cursor: pointer;
+
+    font-size: 24px;
+
+    padding: 0;
+    margin: 0;
+
+    width: auto;
+    height: auto;
+
+    line-height: 1;
+
+    z-index: 10;
+}
+
+#nome,
+#empresa{
+    width: 80%;
+    max-width: 500px;
+    margin: 10px 0;
+}
